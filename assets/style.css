@@ -1,0 +1,18 @@
+@font-face { font-family: "Chakra Petch"; src: url("chakra-petch-700.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+:root { color-scheme: light dark; --bg: #f6f4ee; --ink: #1d2326; --muted: #566064; --line: #d5d1c5; --link: #7d5200; --mark: #f2b01e; }
+@media (prefers-color-scheme: dark) { :root { --bg: #171c20; --ink: #e9e4d4; --muted: #a3adb0; --line: #39444a; --link: #f2b01e; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { display: flex; gap: 1rem; align-items: center; padding-bottom: 1.5rem; border-bottom: 4px solid var(--mark); }
+header img { width: 64px; height: 64px; border-radius: 14px; flex: none; }
+h1, h2 { font-family: "Chakra Petch", system-ui, sans-serif; line-height: 1.2; text-wrap: balance; }
+h1 { margin: 0; font-size: 1.75rem; }
+h2 { margin: 2.25rem 0 .5rem; font-size: 1.25rem; }
+p, ul { margin: .75rem 0; }
+ul { padding-left: 1.25rem; }
+li { margin: .4rem 0; }
+a { color: var(--link); text-underline-offset: .15em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+.meta { margin: .25rem 0 0; color: var(--muted); font-size: .9375rem; }
+code { font-size: .9em; overflow-wrap: anywhere; }
